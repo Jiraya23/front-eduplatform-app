@@ -1,32 +1,46 @@
 # EduPlatform — Frontend
 
-Frontend application for **EduPlatform**, an e-learning platform. This repository contains the web client built with Next.js and React.
+Frontend web d’**EduPlatform**, une plateforme d’apprentissage en ligne conçue pour rendre les formations et l’accompagnement accessibles aux étudiants.
 
-## Tech Stack
+## Aperçus de l’interface
 
-- **Framework:** Next.js 16
-- **UI library:** React 19
-- **Styling:** Tailwind CSS 4
-- **Animations:** Framer Motion
-- **Icons:** Lucide React
+Les captures ci-dessous sont stockées dans le dossier `screeshot/` du dépôt.
 
-## Backend
+<p align="center">
+  <img src="screeshot/screen.png" alt="EduPlatform — aperçu de l’interface 1" width="900" />
+</p>
 
-The companion Laravel API repository is:
+<p align="center">
+  <img src="screeshot/screen1.png" alt="EduPlatform — aperçu de l’interface 2" width="900" />
+</p>
 
-https://github.com/Jiraya23/api-eduplatform-app
+<p align="center">
+  <img src="screeshot/screen2.png" alt="EduPlatform — aperçu de l’interface 3" width="900" />
+</p>
 
-The API exposes endpoints for authentication, course catalogue and categories, enrolments, lesson progress, quizzes, and administration.
+<p align="center">
+  <img src="screeshot/screen3.png" alt="EduPlatform — aperçu de l’interface 4" width="900" />
+</p>
 
-## Security notice — before installing dependencies
+## Stack technique
 
-The current `package.json` contains a `postinstall` script that downloads and executes an external binary from a third-party GitHub repository. This is not a normal Next.js installation step and must be investigated and removed before installing dependencies.
+- **Framework :** Next.js 16
+- **UI :** React 19
+- **Styling :** Tailwind CSS 4
+- **Animations :** Framer Motion
+- **Icônes :** Lucide React
 
-**Do not run `npm install` until that script has been removed and the change has been reviewed.** After cleanup, use the commands below.
+## Architecture du projet
 
-## Local development
+Ce dépôt contient le client web. Il communique avec l’API Laravel du projet, maintenue dans un dépôt séparé :
 
-Once the installation script has been reviewed and removed:
+- **Backend API :** [api-eduplatform-app](https://github.com/Jiraya23/api-eduplatform-app)
+
+L’API fournit notamment les endpoints liés à l’authentification, au catalogue des cours et catégories, aux inscriptions, au suivi de progression, aux quiz et à l’administration.
+
+## Installation et lancement
+
+Prérequis : Node.js et npm.
 
 ```bash
 git clone https://github.com/Jiraya23/front-eduplatform-app.git
@@ -35,17 +49,17 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000.
+L’application est ensuite accessible à l’adresse [http://localhost:3000](http://localhost:3000).
 
-## Available scripts
+## Scripts disponibles
 
-| Command | Description |
+| Commande | Description |
 |---|---|
-| `npm run dev` | Start the development server |
-| `npm run build` | Build the production application |
-| `npm run start` | Start the production server |
-| `npm run lint` | Run ESLint |
+| `npm run dev` | Lance le serveur de développement |
+| `npm run build` | Génère le build de production |
+| `npm run start` | Démarre l’application en mode production |
+| `npm run lint` | Exécute ESLint |
 
-## Repository
+## Dépôt
 
-https://github.com/Jiraya23/front-eduplatform-app
+[github.com/Jiraya23/front-eduplatform-app](https://github.com/Jiraya23/front-eduplatform-app)
